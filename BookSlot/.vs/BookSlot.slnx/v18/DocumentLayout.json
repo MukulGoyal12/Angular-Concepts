@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\mukul\\Angular\\BookSlot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|c:\\mukul\\angular\\bookslot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|c:\\mukul\\angular\\bookslot\\controllers\\slotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|solutionrelative:controllers\\slotcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|c:\\mukul\\angular\\bookslot\\models\\slotcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|solutionrelative:models\\slotcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|c:\\mukul\\angular\\bookslot\\models\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|solutionrelative:models\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|c:\\mukul\\angular\\bookslot\\migrations\\20260611101006_slots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E2C4DD-A21D-DFB8-5B92-E0C010F52A79}|BookSlot.csproj|solutionrelative:migrations\\20260611101006_slots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260611101006_slots.cs",
+              "DocumentMoniker": "C:\\mukul\\Angular\\BookSlot\\Migrations\\20260611101006_slots.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260611101006_slots.cs",
+              "ToolTip": "C:\\mukul\\Angular\\BookSlot\\Migrations\\20260611101006_slots.cs",
+              "RelativeToolTip": "Migrations\\20260611101006_slots.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:10:07.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SlotContext.cs",
+              "DocumentMoniker": "C:\\mukul\\Angular\\BookSlot\\Models\\SlotContext.cs",
+              "RelativeDocumentMoniker": "Models\\SlotContext.cs",
+              "ToolTip": "C:\\mukul\\Angular\\BookSlot\\Models\\SlotContext.cs",
+              "RelativeToolTip": "Models\\SlotContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:06:17.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\mukul\\Angular\\BookSlot\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\mukul\\Angular\\BookSlot\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:06:09.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SlotController.cs",
+              "DocumentMoniker": "C:\\mukul\\Angular\\BookSlot\\Controllers\\SlotController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SlotController.cs",
+              "ToolTip": "C:\\mukul\\Angular\\BookSlot\\Controllers\\SlotController.cs",
+              "RelativeToolTip": "Controllers\\SlotController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAvwCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:06:07.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Slot.cs",
+              "DocumentMoniker": "C:\\mukul\\Angular\\BookSlot\\Models\\Slot.cs",
+              "RelativeDocumentMoniker": "Models\\Slot.cs",
+              "ToolTip": "C:\\mukul\\Angular\\BookSlot\\Models\\Slot.cs",
+              "RelativeToolTip": "Models\\Slot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:05:05.199Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

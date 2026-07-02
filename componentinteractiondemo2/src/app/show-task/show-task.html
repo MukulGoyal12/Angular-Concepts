@@ -1,0 +1,12 @@
+<div style="display:flex">
+@for(t of tasks;track t.taskName){
+<div class="card" style="width: 30%;">
+  <div class="card-body">
+    <h4 class="card-title">{{t.taskName}}</h4>
+    <h4 class="card-title">{{t.taskDescription}}</h4>
+    <p class="card-text">Description</p>
+    <a href="#" class="btn btn-primary">View More</a>
+  </div>
+</div>
+}
+</div>

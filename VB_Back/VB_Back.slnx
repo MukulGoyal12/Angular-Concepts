@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../../../Users/2492274/OneDrive - Cognizant/Desktop/VehicleServiceBooking-Backend/BookingService/BookingService.csproj" />
+  <Project Path="../../../Users/2492274/OneDrive - Cognizant/Desktop/VehicleServiceBooking-Backend/Gateway/Gateway.csproj" />
+  <Project Path="../../../Users/2492274/OneDrive - Cognizant/Desktop/VehicleServiceBooking-Backend/OwnerService/OwnerService.csproj" />
+  <Project Path="../../../Users/2492274/OneDrive - Cognizant/Desktop/VehicleServiceBooking-Backend/ServiceCenterService/ServiceCenterService.csproj" />
+  <Project Path="../../../Users/2492274/OneDrive - Cognizant/Desktop/VehicleServiceBooking-Backend/UserService/UserService.csproj" />
+  <Project Path="../../../Users/2492274/OneDrive - Cognizant/Desktop/VehicleServiceBooking-Backend/VehicleService/VehicleService.csproj" />
+</Solution>
